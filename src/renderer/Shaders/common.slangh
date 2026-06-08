@@ -1,0 +1,29 @@
+// common.slang — Shared structures for mole renderer.
+
+struct UniformData
+{
+    float4x4 model;
+    float4x4 view;
+    float4x4 projection;
+    float3   lightDir;     // Directional light (world space, normalized)
+    float    _pad0;
+    float3   cameraPos;    // Camera position (world space)
+    float    _pad1;
+    float3   baseColor;    // Material base color
+    float    _pad2;
+};
+
+struct VertexInput
+{
+    float3 position : POSITION;
+    float3 normal   : NORMAL;
+    float2 uv       : TEXCOORD0;
+};
+
+struct VertexOutput
+{
+    float4 position : SV_Position;
+    float3 worldPos : WORLDPOS;
+    float3 normal   : NORMAL;
+    float2 uv       : TEXCOORD0;
+};

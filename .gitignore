@@ -1,0 +1,40 @@
+# Build output
+build/
+cmake-build-*/
+
+# Compiled shaders (generated at build time)
+shaders/*.spv
+
+# vcpkg artifacts
+vcpkg.*.nupkg
+
+# IDE / tooling caches
+.cache/
+.claude/
+.vs/
+.vscode/
+*.user
+*.suo
+CMakeSettings.json
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# CPack output
+*.exe
+*.zip
+*.msi
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+_minted/
+
+# LaTeX source (not needed for the main project)
+Latex/
+bib/
